@@ -11,7 +11,7 @@ from sklearn.metrics import silhouette_score
 
 from recommend import popularity_percentile
 from segments import bootstrap_ari, fit_segments
-from tracks import AUDIO_FEATURES, CLUSTER_NAMES, SEED, load_tracks, split_tracks
+from tracks import AUDIO_FEATURES, SEED, load_tracks, split_tracks
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_VERSION = "1.0.0"
