@@ -1,0 +1,5 @@
+*
+!requirements-api.txt
+!src/
+!artifacts/service.joblib
+**/__pycache__
