@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+RK2*.pdf
+mlflow.db
+mlruns/
+mlartifacts/
+.pytest_cache/
+.ruff_cache/

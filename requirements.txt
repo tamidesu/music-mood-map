@@ -1,0 +1,15 @@
+-r requirements-api.txt
+
+# notebooks and experiments
+matplotlib==3.8.4
+seaborn==0.13.2
+torch==2.14.0
+mlflow==3.18.0
+ipython
+ipykernel
+nbconvert==7.16.4
+
+# tests and lint
+pytest==9.2.0
+httpx==0.27.2
+ruff
